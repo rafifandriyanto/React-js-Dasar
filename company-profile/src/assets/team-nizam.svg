@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="nizam-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#142821" />
+      <stop offset="50%" stop-color="#1b382d" />
+      <stop offset="100%" stop-color="#0e1d17" />
+    </linearGradient>
+
+    <!-- Glow / Radial Highlight -->
+    <radialGradient id="nizam-glow" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#3d735f" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#1b382d" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#142821" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="nizam-sun" cx="70%" cy="25%" r="35%">
+      <stop offset="0%" stop-color="#dfa874" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#dfa874" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Skin Gradients -->
+    <linearGradient id="nizam-skin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8be9e" />
+      <stop offset="60%" stop-color="#d69f7d" />
+      <stop offset="100%" stop-color="#bf8563" />
+    </linearGradient>
+    <linearGradient id="nizam-skin-shadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a46946" />
+      <stop offset="100%" stop-color="#7a4628" />
+    </linearGradient>
+
+    <!-- Hair Gradient -->
+    <linearGradient id="nizam-hair" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c2724" />
+      <stop offset="50%" stop-color="#181513" />
+      <stop offset="100%" stop-color="#0f0d0c" />
+    </linearGradient>
+
+    <!-- Blazer Gradient -->
+    <linearGradient id="nizam-blazer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#243d32" />
+      <stop offset="50%" stop-color="#162921" />
+      <stop offset="100%" stop-color="#0c1712" />
+    </linearGradient>
+
+    <linearGradient id="nizam-turtleneck" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a2e2b" />
+      <stop offset="100%" stop-color="#161817" />
+    </linearGradient>
+
+    <!-- Soft Filter -->
+    <filter id="nizam-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+
+    <clipPath id="nizam-avatar-clip">
+      <rect width="400" height="480" rx="0" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#nizam-avatar-clip)">
+    <!-- Backdrop Card -->
+    <rect width="400" height="480" fill="url(#nizam-bg)" />
+    <rect width="400" height="480" fill="url(#nizam-glow)" />
+    <circle cx="280" cy="140" r="160" fill="url(#nizam-sun)" />
+
+    <!-- Ambient Architectural Lines -->
+    <g stroke="rgba(255, 255, 255, 0.05)" stroke-width="1">
+      <circle cx="200" cy="240" r="170" fill="none" stroke-dasharray="4 6" />
+      <circle cx="200" cy="240" r="130" fill="none" />
+      <line x1="40" y1="240" x2="360" y2="240" />
+      <line x1="200" y1="60" x2="200" y2="420" />
+    </g>
+
+    <!-- Badge in background -->
+    <g transform="translate(40, 40)" opacity="0.4">
+      <rect width="48" height="24" rx="4" fill="rgba(255,255,255,0.08)" />
+      <text x="24" y="16" fill="#dfa874" font-family="'DM Sans', sans-serif" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="1">01 / CEO</text>
+    </g>
+
+    <!-- AVATAR ILLUSTRATION -->
+    <g filter="url(#nizam-shadow)">
+      <!-- Shoulders & Coat -->
+      <!-- Back Turtleneck -->
+      <path d="M155 260 C155 240 245 240 245 260 L260 300 C260 310 140 310 140 300 Z" fill="url(#nizam-turtleneck)" />
+
+      <!-- Neck -->
+      <path d="M172 205 L172 262 C172 276 228 276 228 262 L228 205 Z" fill="url(#nizam-skin)" />
+      <path d="M172 215 C190 236 210 236 228 215 L228 238 C210 252 190 252 172 238 Z" fill="url(#nizam-skin-shadow)" opacity="0.4" />
+
+      <!-- Turtleneck Fold & Ribbing -->
+      <path d="M162 250 C162 242 238 242 238 250 L242 278 C242 284 158 284 158 278 Z" fill="#202322" />
+      <line x1="168" y1="262" x2="232" y2="262" stroke="#2c302f" stroke-width="2" />
+      <line x1="166" y1="272" x2="234" y2="272" stroke="#2c302f" stroke-width="2" />
+
+      <!-- Body / Blazer Body -->
+      <path d="M60 480 L100 320 C115 292 145 282 175 280 L200 350 L225 280 C255 282 285 292 300 320 L340 480 Z" fill="url(#nizam-blazer)" />
+
+      <!-- Blazer Lapels -->
+      <!-- Left Lapel -->
+      <path d="M135 284 L185 385 L200 480 L140 480 L76 345 C86 315 110 292 135 284 Z" fill="#1b3228" />
+      <path d="M135 284 L185 385 L168 395 L120 300 Z" fill="#254639" />
+
+      <!-- Right Lapel -->
+      <path d="M265 284 L215 385 L200 480 L260 480 L324 345 C314 315 290 292 265 284 Z" fill="#15271f" />
+      <path d="M265 284 L215 385 L232 395 L280 300 Z" fill="#1f3c2f" />
+
+      <!-- Pocket Square / Lapel Pin -->
+      <g transform="translate(130, 340)">
+        <polygon points="0,0 14,-8 20,4 6,10" fill="#bd6044" />
+        <circle cx="8" cy="18" r="4" fill="#dfa874" />
+      </g>
+
+      <!-- Head Base -->
+      <!-- Ears -->
+      <ellipse cx="140" cy="175" rx="12" ry="18" fill="url(#nizam-skin)" />
+      <ellipse cx="140" cy="175" rx="7" ry="11" fill="#be815e" />
+      <ellipse cx="260" cy="175" rx="12" ry="18" fill="url(#nizam-skin)" />
+      <ellipse cx="260" cy="175" rx="7" ry="11" fill="#b07351" />
+
+      <!-- Face Contour -->
+      <path d="M144 140 C144 85 256 85 256 140 C256 188 238 228 200 234 C162 228 144 188 144 140 Z" fill="url(#nizam-skin)" />
+
+      <!-- Jaw / Cheek Shadow -->
+      <path d="M148 165 C155 200 175 224 200 232 C180 226 158 205 152 175 Z" fill="#bd8260" opacity="0.6" />
+      <path d="M252 165 C245 200 225 224 200 232 C220 226 242 205 248 175 Z" fill="#9d6445" opacity="0.5" />
+
+      <!-- Eyes & Eyebrows -->
+      <!-- Left Eyebrow -->
+      <path d="M160 142 C168 136 182 137 188 141" stroke="#1c1917" stroke-width="4.5" stroke-linecap="round" fill="none" />
+      <!-- Right Eyebrow -->
+      <path d="M212 141 C218 137 232 136 240 142" stroke="#1c1917" stroke-width="4.5" stroke-linecap="round" fill="none" />
+
+      <!-- Left Eye -->
+      <ellipse cx="174" cy="154" rx="9" ry="6" fill="#ffffff" />
+      <circle cx="175" cy="154" r="4.5" fill="#2d2119" />
+      <circle cx="177" cy="152" r="1.5" fill="#ffffff" />
+      <path d="M164 151 C170 147 179 147 184 151" stroke="#251a14" stroke-width="2.5" fill="none" stroke-linecap="round" />
+
+      <!-- Right Eye -->
+      <ellipse cx="226" cy="154" rx="9" ry="6" fill="#ffffff" />
+      <circle cx="225" cy="154" r="4.5" fill="#2d2119" />
+      <circle cx="227" cy="152" r="1.5" fill="#ffffff" />
+      <path d="M216 151 C221 147 230 147 236 151" stroke="#251a14" stroke-width="2.5" fill="none" stroke-linecap="round" />
+
+      <!-- Nose -->
+      <path d="M200 144 L196 178 C196 182 204 182 204 178 Z" fill="#c38a68" />
+      <path d="M192 178 C196 183 204 183 208 178" stroke="#a26848" stroke-width="2" fill="none" stroke-linecap="round" />
+
+      <!-- Mustache / Stubble Hint -->
+      <path d="M188 190 C194 188 206 188 212 190" stroke="#7e4c31" stroke-width="2" stroke-linecap="round" opacity="0.4" />
+
+      <!-- Confident Smile / Lips -->
+      <path d="M185 198 C192 206 208 206 215 198" stroke="#965239" stroke-width="3" stroke-linecap="round" fill="none" />
+      <path d="M188 199 C194 203 206 203 212 199" fill="#fdfdfd" opacity="0.9" />
+
+      <!-- Sharp Beard / Clean Jaw Shadow -->
+      <path d="M168 208 C185 226 215 226 232 208 C226 220 216 228 200 230 C184 228 174 220 168 208 Z" fill="#1b1816" opacity="0.18" />
+
+      <!-- Hair: Modern Pompadour Fade -->
+      <!-- Fade Sides -->
+      <path d="M142 155 C139 125 146 100 152 90 L160 115 C152 125 148 140 146 155 Z" fill="#1f1b19" opacity="0.9" />
+      <path d="M258 155 C261 125 254 100 248 90 L240 115 C248 125 252 140 254 155 Z" fill="#181514" opacity="0.9" />
+
+      <!-- Main Volume Hair Top -->
+      <path d="M146 105 C142 70 170 54 200 52 C234 50 262 70 256 105 C250 82 225 74 198 76 C172 78 154 90 146 105 Z" fill="url(#nizam-hair)" />
+      <!-- Texture Swirls -->
+      <path d="M158 84 C175 64 215 62 238 78 C220 68 185 68 165 84 Z" fill="#3d3632" />
+      <path d="M170 96 C188 78 224 80 246 95 C228 85 195 86 178 98 Z" fill="#36302c" />
+      <path d="M152 110 C160 92 188 90 205 92 C185 96 170 102 160 115 Z" fill="#25201d" />
+
+      <!-- Golden Rim Lighting Accent on Hair & Shoulder -->
+      <path d="M236 68 C248 78 256 94 256 112" stroke="#dfa874" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7" />
+      <path d="M275 288 C290 305 315 340 326 385" stroke="#dfa874" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.4" />
+    </g>
+
+    <!-- Sleek Bottom Gradient Vignette -->
+    <rect y="400" width="400" height="80" fill="url(#nizam-bg)" opacity="0.7" />
+
+    <!-- Modern Card Corner Indicator -->
+    <g transform="translate(340, 440)">
+      <circle cx="0" cy="0" r="14" fill="rgba(255, 255, 255, 0.08)" />
+      <path d="M-4 -4 L4 4 M4 -4 L4 4 L-4 4" stroke="#dfa874" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,283 @@
+.app-wrapper { /* pembungkus paling luar aplikasi */
+  min-height: 100vh; /* tinggi minimal selebar layar penuh */
+} /* penutup .app-wrapper */
+
+.navbar { /* gaya buat bagian menu atas (navbar) */
+  background: #0f172a; /* warna background navbar biru gelap */
+  color: #fff; /* warna teks di navbar jadi putih */
+  display: flex; /* pake flexbox biar isinya gampang diatur sejajar */
+  justify-content: space-between; /* misahin logo di kiri sama menu di kanan */
+  align-items: center; /* biar posisi vertikal isinya pas di tengah */
+  gap: 1rem; /* jarak antar elemen di dalem navbar */
+  padding: 1rem 2rem; /* jarak dalem atas-bawah 1rem, kiri-kanan 2rem */
+  position: sticky; /* biar navbarnya nempel di atas pas halaman di-scroll */
+  top: 0; /* posisi nempelnya tepat di paling atas (0px) */
+  z-index: 50; /* biar navbar selalu di lapisan atas, gak ketutup elemen lain */
+} /* penutup .navbar */
+
+.navbar h2 { /* ngatur judul/logo di dalem navbar */
+  margin: 0; /* ngilangin jarak luar bawaan h2 */
+  font-size: 1.3rem; /* ukuran huruf judul 1.3rem */
+  font-weight: 700; /* ketebalan huruf dibikin tebel (bold) */
+} /* penutup .navbar h2 */
+
+.nav-list { /* ngatur wadah daftar menu navigasi */
+  display: flex; /* bikin item menunya jejer ke samping */
+  flex-wrap: wrap; /* kalo layarnya sempit, menunya turun ke baris baru biar gak kepotong */
+  gap: 1.5rem; /* jarak antar item menu */
+  margin: 0; /* ngilangin margin bawaan tag ul */
+  padding: 0; /* ngilangin padding bawaan tag ul */
+  list-style: none; /* ngilangin titik bullet bawaan daftar ul */
+} /* penutup .nav-list */
+
+.nav-link { /* ngatur gaya tiap link menu */
+  color: #f8fafc; /* warna teks link putih agak kalem */
+  font-weight: 500; /* ketebalan huruf agak medium */
+} /* penutup .nav-link */
+
+.nav-link:hover { /* gaya link pas disentuh kursor mouse */
+  color: #93c5fd; /* berubah jadi warna biru muda pas di-hover */
+} /* penutup .nav-link:hover */
+
+.hero-section { /* ngatur tampilan bagian hero paling depan */
+  min-height: calc(100vh - 4rem); /* tingginya hampir satu layar penuh dikurangin tinggi navbar */
+  display: flex; /* pake flexbox buat ngatur isi hero */
+  flex-direction: column; /* nyusun isinya dari atas ke bawah */
+  justify-content: center; /* posisiin isinya tepat di tengah secara vertikal */
+  align-items: center; /* posisiin isinya tepat di tengah secara horizontal */
+  text-align: center; /* teksnya dibikin rata tengah */
+  padding: 4rem 1.5rem; /* jarak dalem atas-bawah 4rem, kiri-kanan 1.5rem */
+  background: linear-gradient(135deg, #2563eb 0%, #6366f1 100%); /* warna background gradasi miring dari biru ke ungu */
+  color: #ffffff; /* semua teks di hero warnanya putih */
+} /* penutup .hero-section */
+
+.hero-section h1 { /* ngatur judul utama di bagian hero */
+  margin: 0; /* ngilangin margin bawaan h1 */
+  font-size: clamp(2.5rem, 5vw, 4rem); /* ukuran huruf otomatis nyesuain ukuran layar, minimal 2.5rem maksimal 4rem */
+  line-height: 1.05; /* jarak antar baris judul dibikin rapet biar tegas */
+} /* penutup .hero-section h1 */
+
+.hero-section p { /* ngatur paragraf deskripsi di bagian hero */
+  max-width: 720px; /* lebar maksimal paragraf dibatesin biar enak dibaca */
+  margin: 1.5rem auto 2rem; /* jarak atas 1.5rem, tengahin otomatis, jarak bawah 2rem */
+  color: rgba(255, 255, 255, 0.9); /* warna putih agak transparan dikit (90%) */
+  font-size: 1.05rem; /* ukuran huruf sedikit lebih gede dari normal */
+} /* penutup .hero-section p */
+
+.hero-button { /* ngatur gaya tombol di bagian hero */
+  display: inline-flex; /* pake flex inline biar isi tombolnya rapi sejajar */
+  align-items: center; /* teks tombol rata tengah vertikal */
+  justify-content: center; /* teks tombol rata tengah horizontal */
+  gap: 0.75rem; /* jarak antar isi di dalem tombol kalo ada ikon */
+  padding: 0.95rem 1.75rem; /* ukuran dalem tombol biar agak lega diklik */
+  background: #ffffff; /* background tombol warna putih */
+  color: #1d4ed8; /* warna teks tombol biru */
+  border-radius: 9999px; /* bikin ujung tombol jadi bunder penuh (pill) */
+  border: none; /* ngilangin garis pinggir tombol */
+  font-weight: 700; /* teks tombol dibikin tebel */
+  cursor: pointer; /* ubah kursor jadi tangan pas diarahkan ke tombol */
+  transition: /* ngatur animasi halus pas tombol berubah gaya */
+    background 0.2s ease, /* animasi perubahan warna background 0.2 detik */
+    transform 0.2s ease; /* animasi perubahan posisi tombol 0.2 detik */
+} /* penutup .hero-button */
+
+.hero-button:hover { /* gaya tombol hero pas kursor diarahkan ke atasnya */
+  background: #e0f2fe; /* background berubah jadi biru muda banget */
+  transform: translateY(-1px); /* tombolnya agak naik dikit 1px biar kerasa interaktif */
+} /* penutup .hero-button:hover */
+
+.section { /* gaya umum buat tiap bagian (section) di halaman */
+  padding: 5rem 1.5rem; /* jarak dalem atas-bawah 5rem biar lega, kiri-kanan 1.5rem */
+} /* penutup .section */
+
+.section-light { /* variasi section dengan latar lebih terang */
+  background: #f8fafc; /* warna latar putih keabu-abuan */
+} /* penutup .section-light */
+
+.section-heading { /* gaya judul di tiap section */
+  font-size: clamp(2rem, 2.5vw, 2.75rem); /* ukuran huruf responsif antara 2rem sampe 2.75rem */
+  font-weight: 700; /* ketebalan huruf bold */
+  text-align: center; /* judul diratain ke tengah */
+  margin-bottom: 1.75rem; /* jarak bawah sebelum konten di bawahnya */
+} /* penutup .section-heading */
+
+.section-text { /* gaya teks paragraf di section */
+  max-width: 900px; /* lebar maksimal teks 900px */
+  margin: 0 auto; /* posisi kotak teks di tengah halaman */
+  color: #475569; /* warna teks abu-abu gelap */
+  text-align: center; /* teks rata tengah */
+  font-size: 1.05rem; /* ukuran huruf 1.05rem */
+  line-height: 1.8; /* jarak antar baris dibikin agak longgar biar nyaman dibaca */
+} /* penutup .section-text */
+
+.grid-3 { /* wadah buat nyusun kartu jadi berkolom-kolom */
+  display: grid; /* pake CSS Grid buat layouting */
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); /* otomatis bikin kolom sebanyak muatnya dengan lebar minimal 240px */
+  gap: 2rem; /* jarak antar kartu di grid */
+  margin-top: 2rem; /* jarak dari judul di atasnya */
+} /* penutup .grid-3 */
+
+.section-card { /* gaya dasar kartu di dalem section */
+  background: #ffffff; /* background kartu warna putih bersih */
+  border-radius: 1.5rem; /* sudut kartu dibikin melengkung gede */
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08); /* bayangan halus di bawah kartu biar keliatan ngambang */
+  padding: 2rem; /* jarak dalem kartu 2rem */
+} /* penutup .section-card */
+
+.section-card h4 { /* gaya judul di dalem kartu */
+  margin: 0 0 1rem; /* jarak atas 0, kiri-kanan 0, bawah 1rem */
+  font-size: 1.25rem; /* ukuran huruf 1.25rem */
+} /* penutup .section-card h4 */
+
+.section-card p { /* gaya teks deskripsi di dalem kartu */
+  margin: 0; /* ngilangin margin bawaan paragraf */
+  color: #475569; /* warna teks abu-abu gelap */
+  line-height: 1.75; /* tinggi baris teks biar rapi */
+} /* penutup .section-card p */
+
+.contact-wrapper { /* pembungkus buat bagian kontak sama ilustrasinya */
+  max-width: 1000px; /* lebar maksimal 1000px */
+  margin: 3rem auto 0; /* jarak atas 3rem terus ditengahin otomatis */
+  display: grid; /* pake layout grid */
+  grid-template-columns: 1fr 420px; /* dibagi 2 kolom: kiri fleksibel, kanan pas 420px */
+  gap: 2rem; /* jarak antar 2 kolom */
+  align-items: start; /* sejajarin bagian atas kedua kolom */
+} /* penutup .contact-wrapper */
+
+.contact-card { /* gaya kotak kartu khusus form kontak */
+  max-width: 680px; /* lebar maksimal 680px */
+  margin: 0 auto; /* posisi kartu di tengah */
+  padding: 2.5rem; /* jarak dalem kartu 2.5rem */
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%); /* gradasi halus dari putih ke abu muda dari atas ke bawah */
+} /* penutup .contact-card */
+
+.contact-illustration { /* wadah gambar ilustrasi di bagian kontak */
+  display: flex; /* pake flex buat nengahin gambar */
+  align-items: center; /* tengahin secara vertikal */
+  justify-content: center; /* tengahin secara horizontal */
+  padding: 1.5rem; /* jarak dalem wadah ilustrasi */
+} /* penutup .contact-illustration */
+
+.illustration-svg { /* ngatur ukuran gambar ilustrasi SVG */
+  width: 100%; /* lebarnya ngikutin lebar wadah */
+  height: auto; /* tinggi otomatis ngikutin rasio gambar biar gak gepeng */
+  max-width: 460px; /* batas maksimal lebarnya 460px */
+} /* penutup .illustration-svg */
+
+@media (max-width: 900px) { /* aturan khusus kalo ukuran layar HP/tablet di bawah 900px */
+  .contact-wrapper { /* ubah susunan bagian kontak di layar kecil */
+    grid-template-columns: 1fr; /* jadiin 1 kolom aja ke bawah */
+    padding: 0 1rem; /* kasih jarak kiri-kanan biar gak mepet pinggir layar */
+  } /* penutup .contact-wrapper di mobile */
+  .contact-illustration { /* atur ulang posisi gambar ilustrasi di layar kecil */
+    order: -1; /* pindahin gambar ilustrasinya ke paling atas sebelum form */
+    margin-bottom: 0.5rem; /* kasih jarak dikit di bawah gambar */
+  } /* penutup .contact-illustration di mobile */
+} /* penutup aturan media query */
+
+.contact-form { /* ngatur susunan elemen di dalem form kontak */
+  display: flex; /* pake flex */
+  flex-direction: column; /* disusun ke bawah dari atas */
+  gap: 1rem; /* jarak antar kolom inputan */
+} /* penutup .contact-form */
+
+.contact-label { /* ngatur teks label di atas inputan */
+  display: flex; /* pake flex */
+  flex-direction: column; /* label sama inputnya disusun ke bawah */
+  gap: 0.5rem; /* jarak antara tulisan label sama kotaknya */
+  font-weight: 600; /* ketebalan huruf agak tebel */
+  color: #334155; /* warna teks abu tua */
+} /* penutup .contact-label */
+
+.contact-input, /* gaya dasar buat kolom input */
+.contact-textarea { /* disamain juga buat kotak textarea */
+  width: 100%; /* lebarnya penuh ngikutin wadah form */
+  border: 1px solid #cbd5e1; /* garis pinggir tipis warna abu muda */
+  border-radius: 0.9rem; /* sudut kotak agak tumpul */
+  padding: 0.95rem 1rem; /* jarak teks di dalem kotak biar gak mepet garis */
+  font-size: 1rem; /* ukuran teks ketikan 1rem */
+  font-family: inherit; /* jenis huruf ngikutin settingan utama halaman */
+  background: #f8fafc; /* warna dalem kotak abu sangat muda */
+  transition: /* animasi halus pas kotak input lagi diklik */
+    border-color 0.2s ease, /* animasi perubahan warna garis pinggir 0.2 detik */
+    box-shadow 0.2s ease; /* animasi munculin bayangan glow 0.2 detik */
+} /* penutup .contact-input, .contact-textarea */
+
+.contact-input:focus, /* gaya input pas lagi aktif diklik/diketik */
+.contact-textarea:focus { /* gaya textarea pas lagi aktif diklik/diketik */
+  outline: none; /* ngilangin garis fokus bawaan browser */
+  border-color: #2563eb; /* warna garis pinggir berubah jadi biru */
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1); /* ngasih efek cahaya biru tipis di sekeliling kotak */
+} /* penutup :focus */
+
+.contact-textarea { /* aturan tambahan khusus buat textarea */
+  min-height: 140px; /* tinggi minimal kotak pesan 140px */
+  resize: vertical; /* user cuma bisa narik ukuran tinggi atas-bawah aja */
+} /* penutup .contact-textarea */
+
+.contact-button { /* gaya tombol kirim di form kontak */
+  align-self: flex-start; /* posisi tombol nempel di sebelah kiri */
+  padding: 0.9rem 1.4rem; /* ukuran dalem tombol */
+  border: none; /* tanpa garis pinggir */
+  border-radius: 9999px; /* bentuk tombol bunder di ujungnya */
+  background: linear-gradient(135deg, #2563eb 0%, #6366f1 100%); /* warna tombol gradasi biru ke ungu */
+  color: #ffffff; /* warna tulisan tombol putih */
+  font-weight: 700; /* tulisan tombol tebel */
+  cursor: pointer; /* kursor jadi ikon tangan pas diarahkan */
+  transition: /* animasi halus buat tombol */
+    transform 0.2s ease, /* animasi gerak posisi 0.2 detik */
+    box-shadow 0.2s ease; /* animasi bayangan 0.2 detik */
+} /* penutup .contact-button */
+
+.contact-button:hover { /* gaya tombol kontak pas di-hover kursor */
+  transform: translateY(-1px); /* tombol naik dikit 1px */
+  box-shadow: 0 14px 32px rgba(37, 99, 235, 0.22); /* muncul bayangan warna biru di bawah tombol */
+} /* penutup .contact-button:hover */
+
+.contact-success { /* gaya kotak notifikasi pas pesan berhasil dikirim */
+  background: #ecfdf3; /* background hijau muda lembut */
+  border: 1px solid #86efac; /* garis pinggir hijau terang */
+  border-radius: 1rem; /* sudut kotak melengkung */
+  padding: 1.5rem; /* jarak dalem kotak */
+  color: #166534; /* warna teks hijau tua */
+} /* penutup .contact-success */
+
+.contact-success h4 { /* judul di dalem kotak pesan sukses */
+  margin: 0 0 0.75rem; /* jarak bawah 0.75rem */
+  font-size: 1.25rem; /* ukuran huruf 1.25rem */
+} /* penutup .contact-success h4 */
+
+.contact-success p { /* paragraf di dalem kotak pesan sukses */
+  margin: 0; /* ngilangin margin bawaan */
+  line-height: 1.75; /* jarak antar baris teks */
+} /* penutup .contact-success p */
+
+.team-card img { /* ngatur foto anggota di kartu tim */
+  width: 150px; /* lebar foto 150px */
+  height: 150px; /* tinggi foto 150px biar kotak */
+  border-radius: 9999px; /* dibikin bunder sempurna jadi lingkaran */
+  object-fit: cover; /* biar gambar ngepas penuh tanpa ketarik/gepeng */
+  display: block; /* dijadiin elemen block biar bisa ditengahin pake margin auto */
+  margin: 0 auto 1.25rem; /* posisi foto di tengah horizontal, jarak bawah 1.25rem */
+} /* penutup .team-card img */
+
+.team-card h4 { /* ngatur nama anggota tim */
+  margin: 0 0 0.5rem; /* jarak bawah 0.5rem sebelum tulisan jabatan */
+  font-size: 1.25rem; /* ukuran huruf nama */
+} /* penutup .team-card h4 */
+
+.team-card p { /* ngatur tulisan jabatan anggota tim */
+  margin: 0; /* ngilangin margin bawaan */
+  color: #64748b; /* warna teks abu-abu kalem */
+} /* penutup .team-card p */
+
+.footer { /* ngatur gaya bagian paling bawah (footer) */
+  background: #1d4ed8; /* warna latar footer biru */
+  color: #ffffff; /* warna teks footer putih */
+  text-align: center; /* teks copyright diratain ke tengah */
+  padding: 2rem 1.5rem; /* jarak dalem atas-bawah 2rem, kiri-kanan 1.5rem */
+} /* penutup .footer */
+
+.footer p { /* ngatur paragraf di dalem footer */
+  margin: 0; /* ngilangin jarak bawaan paragraf biar posisinya pas di tengah */
+} /* penutup .footer p */

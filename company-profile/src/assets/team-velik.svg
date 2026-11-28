@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="velik-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121e28" />
+      <stop offset="50%" stop-color="#172b38" />
+      <stop offset="100%" stop-color="#0b131a" />
+    </linearGradient>
+
+    <!-- Glow / Radial Highlight -->
+    <radialGradient id="velik-glow" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#2a5369" stop-opacity="0.65" />
+      <stop offset="60%" stop-color="#172b38" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#0b131a" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="velik-neon" cx="30%" cy="20%" r="40%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Skin Gradients -->
+    <linearGradient id="velik-skin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2cbaf" />
+      <stop offset="60%" stop-color="#dea485" />
+      <stop offset="100%" stop-color="#c58a69" />
+    </linearGradient>
+
+    <linearGradient id="velik-skin-shadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ab6f4d" />
+      <stop offset="100%" stop-color="#834b2c" />
+    </linearGradient>
+
+    <!-- Hair Gradient -->
+    <linearGradient id="velik-hair" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#24222a" />
+      <stop offset="50%" stop-color="#17161b" />
+      <stop offset="100%" stop-color="#0d0c10" />
+    </linearGradient>
+
+    <!-- Jacket / Hoodie Gradient -->
+    <linearGradient id="velik-hoodie" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#253542" />
+      <stop offset="50%" stop-color="#18232c" />
+      <stop offset="100%" stop-color="#0e151b" />
+    </linearGradient>
+
+    <!-- Glasses Lens Sheen -->
+    <linearGradient id="velik-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.05" />
+    </linearGradient>
+
+    <filter id="velik-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.38" />
+    </filter>
+
+    <clipPath id="velik-avatar-clip">
+      <rect width="400" height="480" rx="0" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#velik-avatar-clip)">
+    <!-- Backdrop Card -->
+    <rect width="400" height="480" fill="url(#velik-bg)" />
+    <rect width="400" height="480" fill="url(#velik-glow)" />
+    <circle cx="120" cy="120" r="180" fill="url(#velik-neon)" />
+
+    <!-- Tech / Constellation Matrix in BG -->
+    <g stroke="rgba(56, 189, 248, 0.08)" stroke-width="1">
+      <circle cx="200" cy="240" r="160" fill="none" stroke-dasharray="3 5" />
+      <circle cx="200" cy="240" r="120" fill="none" />
+      <path d="M60 160 L140 160 L180 200" fill="none" />
+      <path d="M340 320 L280 320 L240 280" fill="none" />
+      <circle cx="180" cy="200" r="3" fill="rgba(56, 189, 248, 0.3)" />
+      <circle cx="240" cy="280" r="3" fill="rgba(56, 189, 248, 0.3)" />
+    </g>
+
+    <!-- Badge in background -->
+    <g transform="translate(40, 40)" opacity="0.45">
+      <rect width="48" height="24" rx="4" fill="rgba(255,255,255,0.08)" />
+      <text x="24" y="16" fill="#38bdf8" font-family="'DM Sans', sans-serif" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="1">02 / CTO</text>
+    </g>
+
+    <!-- AVATAR ILLUSTRATION -->
+    <g filter="url(#velik-shadow)">
+      <!-- Shoulders & Tech Hoodie -->
+      <path d="M150 250 C150 236 250 236 250 250 L260 290 C260 300 140 300 140 290 Z" fill="#141c23" />
+
+      <!-- Neck -->
+      <path d="M172 195 L172 258 C172 272 228 272 228 258 L228 195 Z" fill="url(#velik-skin)" />
+      <path d="M172 205 C190 226 210 226 228 205 L228 226 C210 242 190 242 172 226 Z" fill="url(#velik-skin-shadow)" opacity="0.4" />
+
+      <!-- Hoodie Collar & Zip Inner -->
+      <path d="M152 245 C152 235 248 235 248 245 L260 315 L140 315 Z" fill="#192630" />
+      <!-- Inner T-shirt -->
+      <path d="M180 255 L220 255 L210 320 L190 320 Z" fill="#293b49" />
+
+      <!-- Main Hoodie Coat -->
+      <path d="M55 480 L95 320 C110 286 142 276 172 274 L200 340 L228 274 C258 276 290 286 305 320 L345 480 Z" fill="url(#velik-hoodie)" />
+
+      <!-- Hoodie Flaps & Zip -->
+      <!-- Left Flap -->
+      <path d="M130 274 L192 375 L192 480 L135 480 L75 345 C86 312 108 285 130 274 Z" fill="#1e2c37" />
+      <!-- Right Flap -->
+      <path d="M270 274 L208 375 L208 480 L265 480 L325 345 C314 312 292 285 270 274 Z" fill="#141f27" />
+
+      <!-- Minimalist Cyan Neon Zipper Line -->
+      <line x1="200" y1="340" x2="200" y2="480" stroke="#38bdf8" stroke-width="2.5" opacity="0.8" />
+      <circle cx="200" cy="342" r="3.5" fill="#38bdf8" />
+
+      <!-- Head Base -->
+      <!-- Ears -->
+      <ellipse cx="138" cy="172" rx="11" ry="17" fill="url(#velik-skin)" />
+      <ellipse cx="138" cy="172" rx="6" ry="10" fill="#be815e" />
+      <ellipse cx="262" cy="172" rx="11" ry="17" fill="url(#velik-skin)" />
+      <ellipse cx="262" cy="172" rx="6" ry="10" fill="#b07351" />
+
+      <!-- Face Contour (Sharper, Modern Oval) -->
+      <path d="M145 138 C145 84 255 84 255 138 C255 186 236 224 200 230 C164 224 145 186 145 138 Z" fill="url(#velik-skin)" />
+
+      <!-- Subtle Side Shading -->
+      <path d="M146 160 C154 195 174 218 200 228 C178 222 156 200 150 170 Z" fill="#bc8363" opacity="0.5" />
+      <path d="M254 160 C246 195 226 218 200 228 C222 222 244 200 250 170 Z" fill="#9f6648" opacity="0.45" />
+
+      <!-- Eyebrows -->
+      <path d="M160 138 C168 133 182 134 188 138" stroke="#1d1a21" stroke-width="4" stroke-linecap="round" fill="none" />
+      <path d="M212 138 C218 134 232 133 240 138" stroke="#1d1a21" stroke-width="4" stroke-linecap="round" fill="none" />
+
+      <!-- Eyes Behind Glasses -->
+      <ellipse cx="174" cy="151" rx="8" ry="5.5" fill="#ffffff" />
+      <circle cx="174" cy="151" r="4.2" fill="#231b26" />
+      <circle cx="176" cy="149" r="1.4" fill="#ffffff" />
+
+      <ellipse cx="226" cy="151" rx="8" ry="5.5" fill="#ffffff" />
+      <circle cx="226" cy="151" r="4.2" fill="#231b26" />
+      <circle cx="228" cy="149" r="1.4" fill="#ffffff" />
+
+      <!-- STYLISH ROUND WIREFRAME GLASSES -->
+      <!-- Left Rim -->
+      <circle cx="173" cy="152" r="19" fill="url(#velik-glass)" stroke="#1a2027" stroke-width="3" />
+      <circle cx="173" cy="152" r="18" fill="none" stroke="rgba(56, 189, 248, 0.4)" stroke-width="1" />
+      <path d="M162 142 L180 142" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.6" />
+
+      <!-- Right Rim -->
+      <circle cx="227" cy="152" r="19" fill="url(#velik-glass)" stroke="#1a2027" stroke-width="3" />
+      <circle cx="227" cy="152" r="18" fill="none" stroke="rgba(56, 189, 248, 0.4)" stroke-width="1" />
+      <path d="M216 142 L234 142" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.6" />
+
+      <!-- Glasses Bridge & Temples -->
+      <path d="M192 150 C196 146 204 146 208 150" stroke="#1a2027" stroke-width="3" fill="none" />
+      <line x1="154" y1="150" x2="138" y2="152" stroke="#1a2027" stroke-width="2.5" />
+      <line x1="246" y1="150" x2="262" y2="152" stroke="#1a2027" stroke-width="2.5" />
+
+      <!-- Nose -->
+      <path d="M200 152 L197 177 C197 180 203 180 203 177 Z" fill="#bf8866" />
+      <path d="M194 177 C198 181 202 181 206 177" stroke="#9e6648" stroke-width="2" fill="none" stroke-linecap="round" />
+
+      <!-- Mouth / Calm Slight Smile -->
+      <path d="M187 196 C194 201 206 201 213 196" stroke="#8d4b35" stroke-width="3" stroke-linecap="round" fill="none" />
+
+      <!-- Hair: Modern Textured Wavy Fringe -->
+      <path d="M142 140 C138 100 150 78 165 65 C190 48 230 50 250 75 C265 95 260 125 258 140 C252 118 245 105 235 98 C215 88 185 86 162 102 C152 112 146 126 142 140 Z" fill="url(#velik-hair)" />
+
+      <!-- Wavy Layers & Fringe Tips -->
+      <path d="M160 85 C178 68 210 65 235 80 C215 72 185 74 168 88 Z" fill="#35313d" />
+      <path d="M172 98 C192 82 225 84 245 98 C222 90 195 90 178 102 Z" fill="#2d2935" />
+      <!-- Stylized strands dropping over forehead -->
+      <path d="M178 95 C182 112 184 122 174 128 C178 120 182 110 184 98 Z" fill="#1b1820" />
+      <path d="M205 92 C210 110 216 120 222 125 C218 116 214 108 212 94 Z" fill="#1b1820" />
+
+      <!-- Cool Cyan Rim Lighting on Hair Edge -->
+      <path d="M148 76 C165 58 198 52 232 58" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.6" />
+      <path d="M85 330 C100 300 120 282 135 275" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" fill="none" opacity="0.4" />
+    </g>
+
+    <!-- Sleek Bottom Gradient Vignette -->
+    <rect y="400" width="400" height="80" fill="url(#velik-bg)" opacity="0.7" />
+
+    <!-- Modern Card Corner Indicator -->
+    <g transform="translate(340, 440)">
+      <circle cx="0" cy="0" r="14" fill="rgba(255, 255, 255, 0.08)" />
+      <path d="M-4 -4 L4 4 M4 -4 L4 4 L-4 4" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    </g>
+  </g>
+</svg>

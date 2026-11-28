@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="prince-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#28140e" />
+      <stop offset="50%" stop-color="#381b13" />
+      <stop offset="100%" stop-color="#180b07" />
+    </linearGradient>
+
+    <!-- Glow / Radial Highlight -->
+    <radialGradient id="prince-glow" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#bd6044" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#e27d60" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#180b07" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="prince-sun" cx="65%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#f4a261" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#f4a261" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Skin Gradients -->
+    <linearGradient id="prince-skin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5ceb4" />
+      <stop offset="60%" stop-color="#e2a88a" />
+      <stop offset="100%" stop-color="#c88c6c" />
+    </linearGradient>
+
+    <linearGradient id="prince-skin-shadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b07352" />
+      <stop offset="100%" stop-color="#844f32" />
+    </linearGradient>
+
+    <!-- Hair Gradient -->
+    <linearGradient id="prince-hair" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38261e" />
+      <stop offset="50%" stop-color="#221611" />
+      <stop offset="100%" stop-color="#140b08" />
+    </linearGradient>
+
+    <!-- Terracotta Linen Shirt Gradient -->
+    <linearGradient id="prince-shirt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bd6044" />
+      <stop offset="50%" stop-color="#a34a30" />
+      <stop offset="100%" stop-color="#6e2b18" />
+    </linearGradient>
+
+    <filter id="prince-shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.38" />
+    </filter>
+
+    <clipPath id="prince-avatar-clip">
+      <rect width="400" height="480" rx="0" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#prince-avatar-clip)">
+    <!-- Backdrop Card -->
+    <rect width="400" height="480" fill="url(#prince-bg)" />
+    <rect width="400" height="480" fill="url(#prince-glow)" />
+    <circle cx="260" cy="110" r="170" fill="url(#prince-sun)" />
+
+    <!-- Ambient Geometric Arcs & Sunrays in BG -->
+    <g stroke="rgba(244, 162, 97, 0.08)" stroke-width="1">
+      <circle cx="200" cy="240" r="160" fill="none" stroke-dasharray="2 4" />
+      <circle cx="200" cy="240" r="125" fill="none" />
+      <path d="M120 80 Q200 40 280 80" fill="none" />
+      <line x1="80" y1="240" x2="320" y2="240" />
+      <circle cx="260" cy="110" r="4" fill="rgba(244, 162, 97, 0.4)" />
+    </g>
+
+    <!-- Badge in background -->
+    <g transform="translate(40, 40)" opacity="0.45">
+      <rect width="48" height="24" rx="4" fill="rgba(255,255,255,0.08)" />
+      <text x="24" y="16" fill="#f4a261" font-family="'DM Sans', sans-serif" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="1">03 / CMO</text>
+    </g>
+
+    <!-- AVATAR ILLUSTRATION -->
+    <g filter="url(#prince-shadow)">
+      <!-- Shoulders & Shirt -->
+      <!-- Inner T-shirt (Cream / Warm Off-white) -->
+      <path d="M165 240 L235 240 L240 330 L160 330 Z" fill="#f5ede3" />
+      <path d="M180 248 C192 258 208 258 220 248 L225 290 L175 290 Z" fill="#dfd2c4" opacity="0.6" />
+
+      <!-- Neck -->
+      <path d="M172 195 L172 258 C172 272 228 272 228 258 L228 195 Z" fill="url(#prince-skin)" />
+      <path d="M172 205 C190 228 210 228 228 205 L228 228 C210 246 190 246 172 228 Z" fill="url(#prince-skin-shadow)" opacity="0.42" />
+
+      <!-- Terracotta Open Shirt Body -->
+      <path d="M55 480 L95 315 C110 284 140 274 168 270 L200 340 L232 270 C260 274 290 284 305 315 L345 480 Z" fill="url(#prince-shirt)" />
+
+      <!-- Left Collar & Lapel -->
+      <path d="M130 270 L188 365 L188 480 L130 480 L75 340 C85 310 108 282 130 270 Z" fill="#bf6145" />
+      <path d="M130 270 L188 365 L172 375 L118 285 Z" fill="#cf7357" />
+
+      <!-- Right Collar & Lapel -->
+      <path d="M270 270 L212 365 L212 480 L270 480 L325 340 C315 310 292 282 270 270 Z" fill="#9e452c" />
+      <path d="M270 270 L212 365 L228 375 L282 285 Z" fill="#af5237" />
+
+      <!-- Tortoise Shell Buttons -->
+      <circle cx="195" cy="405" r="4.5" fill="#422217" />
+      <circle cx="195" cy="445" r="4.5" fill="#422217" />
+
+      <!-- Head Base -->
+      <!-- Ears & Modern Stud -->
+      <ellipse cx="138" cy="172" rx="11" ry="17" fill="url(#prince-skin)" />
+      <ellipse cx="138" cy="172" rx="6" ry="10" fill="#be815e" />
+      <!-- Silver/Gold Ear Cuff on Left Ear -->
+      <rect x="127" y="165" width="4" height="6" rx="2" fill="#f4a261" />
+
+      <ellipse cx="262" cy="172" rx="11" ry="17" fill="url(#prince-skin)" />
+      <ellipse cx="262" cy="172" rx="6" ry="10" fill="#b07351" />
+
+      <!-- Face Contour -->
+      <path d="M145 138 C145 84 255 84 255 138 C255 186 236 226 200 232 C164 226 145 186 145 138 Z" fill="url(#prince-skin)" />
+
+      <!-- Cheek & Jaw Sculpting -->
+      <path d="M146 160 C154 195 174 220 200 230 C178 224 156 202 150 170 Z" fill="#be8564" opacity="0.5" />
+      <path d="M254 160 C246 195 226 220 200 230 C222 224 244 202 250 170 Z" fill="#9f6546" opacity="0.45" />
+
+      <!-- Eyebrows (Dynamic Arch) -->
+      <path d="M160 137 C168 131 182 133 188 138" stroke="#251610" stroke-width="4.2" stroke-linecap="round" fill="none" />
+      <path d="M212 138 C218 133 232 131 240 137" stroke="#251610" stroke-width="4.2" stroke-linecap="round" fill="none" />
+
+      <!-- Eyes (Engaging, warm expression) -->
+      <ellipse cx="174" cy="151" rx="8.5" ry="6" fill="#ffffff" />
+      <circle cx="175" cy="151" r="4.3" fill="#301c13" />
+      <circle cx="177" cy="149" r="1.5" fill="#ffffff" />
+      <path d="M164 148 C170 144 179 144 184 148" stroke="#24140d" stroke-width="2.5" fill="none" stroke-linecap="round" />
+
+      <ellipse cx="226" cy="151" rx="8.5" ry="6" fill="#ffffff" />
+      <circle cx="225" cy="151" r="4.3" fill="#301c13" />
+      <circle cx="227" cy="149" r="1.5" fill="#ffffff" />
+      <path d="M216 148 C221 144 230 144 236 148" stroke="#24140d" stroke-width="2.5" fill="none" stroke-linecap="round" />
+
+      <!-- Nose -->
+      <path d="M200 144 L196 177 C196 181 204 181 204 177 Z" fill="#c48a66" />
+      <path d="M193 177 C197 181 203 181 207 177" stroke="#a06746" stroke-width="2" fill="none" stroke-linecap="round" />
+
+      <!-- Playful / Charming Confident Smile -->
+      <path d="M185 196 C193 206 207 206 216 198" stroke="#944f37" stroke-width="3" stroke-linecap="round" fill="none" />
+      <path d="M188 197 C194 203 206 203 213 199" fill="#ffffff" opacity="0.9" />
+
+      <!-- Hair: Modern Flowing Undercut with Caramel Highlights -->
+      <!-- Sides -->
+      <path d="M142 150 C140 120 146 100 152 90 L160 115 C152 125 148 138 144 150 Z" fill="#241610" opacity="0.9" />
+      <path d="M258 150 C260 120 254 100 248 90 L240 115 C248 125 252 138 256 150 Z" fill="#1b0f0b" opacity="0.9" />
+
+      <!-- Volume Hair Waves -->
+      <path d="M144 102 C138 65 168 46 204 46 C238 46 264 65 258 102 C252 80 230 70 200 70 C170 70 152 82 144 102 Z" fill="url(#prince-hair)" />
+
+      <!-- Caramel Sunlit Waves -->
+      <path d="M155 78 C176 56 220 54 245 74 C224 62 185 64 162 82 Z" fill="#5a3d31" />
+      <path d="M168 92 C192 70 232 72 250 90 C228 78 192 78 174 96 Z" fill="#6f4838" />
+      <!-- Golden Light Sweep -->
+      <path d="M180 62 C204 54 228 58 242 70" stroke="#f4a261" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.75" />
+      <path d="M190 74 C212 68 234 72 246 82" stroke="#f4a261" stroke-width="1.8" stroke-linecap="round" fill="none" opacity="0.6" />
+
+      <!-- Terracotta Sunset Rim Lighting on Shoulder -->
+      <path d="M272 278 C290 298 316 332 328 375" stroke="#f4a261" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.5" />
+    </g>
+
+    <!-- Sleek Bottom Gradient Vignette -->
+    <rect y="400" width="400" height="80" fill="url(#prince-bg)" opacity="0.7" />
+
+    <!-- Modern Card Corner Indicator -->
+    <g transform="translate(340, 440)">
+      <circle cx="0" cy="0" r="14" fill="rgba(255, 255, 255, 0.08)" />
+      <path d="M-4 -4 L4 4 M4 -4 L4 4 L-4 4" stroke="#f4a261" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    </g>
+  </g>
+</svg>

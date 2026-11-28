@@ -1,0 +1,44 @@
+:root { /* ngatur gaya dasar buat seluruh elemen paling luar di halaman */
+  color-scheme: light; /* ngasih tau browser kalo tema web ini mode terang */
+  font-family: /* milih jenis huruf utama secara berurutan dari yang tersedia di perangkat */
+    ui-sans-serif, /* font sans-serif bawaan sistem modern */
+    system-ui, /* font default sistem operasi */
+    -apple-system, /* font bawaan buat perangkat Apple */
+    BlinkMacSystemFont, /* font bawaan buat Chrome di macOS */
+    "Segoe UI", /* font bawaan buat Windows */
+    sans-serif; /* cadangan terakhir pake font tanpa kait standar */
+  font-size: 16px; /* ukuran huruf dasar 16px */
+  line-height: 1.6; /* jarak antar baris teks biar enak dibaca */
+  color: #0f172a; /* warna teks default biru tua hampir item */
+  background-color: #f8fafc; /* warna latar belakang default putih keabu-abuan */
+} /* penutup blok :root */
+
+* { /* milih semua elemen HTML yang ada di halaman */
+  box-sizing: border-box; /* biar padding sama border masuk hitungan ukuran lebar/tinggi elemen */
+} /* penutup selector bintang */
+
+html { /* ngatur tag html utama */
+  scroll-behavior: smooth; /* biar pas klik link ke bagian lain, scroll-nya halus gak loncat */
+} /* penutup tag html */
+
+body { /* ngatur tampilan tag body */
+  margin: 0; /* ngilangin jarak bawaan browser di pinggiran halaman */
+  min-height: 100vh; /* tinggi minimal selebar layar penuh (100% viewport height) */
+  background: #f8fafc; /* warna latar belakang halaman */
+  color: #0f172a; /* warna teks di dalem body */
+} /* penutup tag body */
+
+button, /* ngatur elemen tombol */
+a { /* sekalian ngatur elemen link juga */
+  font: inherit; /* biar font tombol sama link ngikutin font induknya */
+} /* penutup selector button, a */
+
+a { /* ngatur khusus semua tag link (a) */
+  color: inherit; /* warna link ngikut warna teks induknya, gak biru default */
+  text-decoration: none; /* ngilangin garis bawah bawaan di teks link */
+} /* penutup tag a */
+
+img { /* ngatur semua elemen gambar */
+  max-width: 100%; /* biar gambar gak melebar keluar dari wadahnya */
+  display: block; /* ngilangin celah kosong kecil di bawah gambar */
+} /* penutup tag img */
